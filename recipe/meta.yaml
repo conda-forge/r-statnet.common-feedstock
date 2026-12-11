@@ -3,7 +3,7 @@
 
 package:
   name: r-statnet.common
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 66787cbada206c85d884af5ffa234aedec9aa96634230380322a30c7951dd33f
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
